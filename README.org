@@ -1,0 +1,40 @@
+#+title: Portfolio Generator
+#+AUTHOR: Sharingan
+#+DESCRIPTION: A minimalist, CLI-based personal website factory tailored for Gruvbox-themed portfolio sites.
+
+A lightweight, interactive Python CLI tool that dynamically generates a sleek, high-contrast personal portfolio website from terminal inputs. It outputs a structured, responsive HTML layout paired with an external, riced stylesheet.
+
+* Features
+
+* *Interactive CLI:* Prompts for basic metadata, skills, and custom social links.
+* *Dynamic Lists:* Loops through user data to generate modular skill tags and project preview cards complete with live iframes.
+* *External CSS Architecture:* Keeps structure and presentation decoupled by cleanly writing separate =index.html= and =style.css= files.
+* *Zero Framework Overhead:* Outputs pure, standard-compliant semantic HTML and raw CSS.
+
+* Requirements
+
+* Python 3.x
+
+* Installation & Directory Setup
+Clone or place the script within your working repository. Ensure your local folder structure mirrors the following layout for default assets (like profile pictures) to render correctly:
+
+#+begin_src text
+├── main.py          # The portfolio generator script
+├── img/
+│   └── pfp-alt.jpg  # Place your profile picture here before running
+#+end_src
+
+* Usage
+Execute the script from your terminal:
+
+#+begin_src bash
+python main.py
+#+end_src
+
+Follow the interactive terminal prompts to supply your profile information, list your technical skills, map your social handles, and build your project showcase blocks.
+
+* Configuration Output
+Upon successful execution, the script generates:
+
+* =index.html=: Pre-mapped with FontAwesome CDN icons, custom looping sections, and metadata.
+* =style.css=: A static, high-contrast external stylesheet matching the specified theme criteria.

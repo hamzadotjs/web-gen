@@ -7,7 +7,7 @@ print("SETUP NOTE: To use a custom profile picture, please")
 print("place your image in a folder named 'img', name it")
 print("'pfp-alt.jpg', and keep it next to this script, Once you add it, reload, and you will have the pfp all set!")
 print("=" * 50)
-print() # Just prints a blank line for spacing
+print()
 
 name = input("What is your name: ")
 title = input("What Is your title: ")
@@ -20,11 +20,11 @@ def skillask():
     if skills_choice in ["yes", "y"]:
         while True:
             skill = input("Enter a skill: ")
-            skills_list.append(skill) # Save the skill to our list
+            skills_list.append(skill)
 
             another = input("Do you have other skills? (Yes/No): ").strip().lower()
             if another not in ["yes", "y"]:
-                break # This correctly breaks out of the while loop
+                break
 
 skillask()
 
@@ -40,7 +40,6 @@ def projectask():
             p_desc = input("Enter project description: ")
             p_link = input("Enter project link/URL: ")
 
-            # Save all three parts together as one item
             projects_list.append({
                 "title": p_title,
                 "description": p_desc,
@@ -57,7 +56,6 @@ socials_list = []
 def socialask():
     social_choice = input("Do you want to add social links? (Yes/No): ").strip().lower()
 
-    # A dictionary to map the user's input to your exact Font Awesome icon classes
     icon_mapping = {
         "github": "fab fa-github",
         "bluesky": "fab fa-bluesky",
@@ -75,7 +73,6 @@ def socialask():
             platform = input("Enter platform name: ").strip().lower()
             url = input("Enter your profile/contact URL: ").strip()
 
-            # Find the icon class, default to a generic link icon if they type something else
             icon_class = icon_mapping.get(platform, "fa-solid fa-link")
 
             socials_list.append({

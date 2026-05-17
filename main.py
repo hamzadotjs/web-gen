@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 
+import readline
+
 print("=" * 50)
 print("SETUP NOTE: To use a custom profile picture, please")
 print("place your image in a folder named 'img', name it")
